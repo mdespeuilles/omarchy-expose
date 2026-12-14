@@ -1,0 +1,33 @@
+{
+  "tooltip": "Exposé — all windows (right click: settings)",
+  "filter.all": "All",
+  "filter.workspace": "Workspace %1",
+  "search.placeholder": "Type to filter windows",
+  "empty": "No open windows",
+  "noMatches": "No window matches “%1”",
+  "hint": "Arrows to move · Enter to open · Tab to switch workspace · Esc to close",
+  "close": "Close window",
+  "windows": {
+    "one": "%1 window",
+    "other": "%1 windows"
+  },
+  "settings.title": "Exposé settings",
+  "settings.shortcut": "Keyboard shortcut",
+  "settings.shortcutHelp": "Opens the Exposé from anywhere. Click the box, then press the keys you want.",
+  "settings.none": "No shortcut",
+  "settings.change": "Change",
+  "settings.remove": "Remove",
+  "settings.cancel": "Cancel",
+  "settings.close": "Close",
+  "settings.press": "Press the new shortcut…",
+  "settings.pressHint": "Hold the modifiers, then press a key. Esc cancels.",
+  "settings.needsModifier": "Add Super, Ctrl or Alt to that key (F-keys work alone).",
+  "settings.unsupported": "That key can't be used for a shortcut.",
+  "settings.conflict": "Already used by “%1”. Press another combination.",
+  "settings.saved": "Saved: %1 now opens the Exposé.",
+  "settings.removed": "Shortcut removed.",
+  "settings.failed": "Could not write ~/.config/hypr/bindings.lua.",
+  "settings.notActive": "Saved, but Hyprland has not loaded it yet. Check bindings.lua.",
+  "settings.file": "Stored in ~/.config/hypr/bindings.lua",
+  "settings.open": "Settings"
+}

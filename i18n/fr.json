@@ -1,0 +1,33 @@
+{
+  "tooltip": "Exposé — toutes les fenêtres (clic droit : réglages)",
+  "filter.all": "Toutes",
+  "filter.workspace": "Espace %1",
+  "search.placeholder": "Tapez pour filtrer les fenêtres",
+  "empty": "Aucune fenêtre ouverte",
+  "noMatches": "Aucune fenêtre ne correspond à « %1 »",
+  "hint": "Flèches pour naviguer · Entrée pour ouvrir · Tab pour changer d’espace · Échap pour fermer",
+  "close": "Fermer la fenêtre",
+  "windows": {
+    "one": "%1 fenêtre",
+    "other": "%1 fenêtres"
+  },
+  "settings.title": "Réglages de l’Exposé",
+  "settings.shortcut": "Raccourci clavier",
+  "settings.shortcutHelp": "Ouvre l’Exposé depuis n’importe où. Cliquez sur le cadre, puis appuyez sur les touches voulues.",
+  "settings.none": "Aucun raccourci",
+  "settings.change": "Modifier",
+  "settings.remove": "Supprimer",
+  "settings.cancel": "Annuler",
+  "settings.close": "Fermer",
+  "settings.press": "Appuyez sur le nouveau raccourci…",
+  "settings.pressHint": "Maintenez les touches de modification, puis appuyez sur une touche. Échap annule.",
+  "settings.needsModifier": "Ajoutez Super, Ctrl ou Alt à cette touche (les touches F fonctionnent seules).",
+  "settings.unsupported": "Cette touche ne peut pas servir de raccourci.",
+  "settings.conflict": "Déjà utilisé par « %1 ». Essayez une autre combinaison.",
+  "settings.saved": "Enregistré : %1 ouvre maintenant l’Exposé.",
+  "settings.removed": "Raccourci supprimé.",
+  "settings.failed": "Impossible d’écrire ~/.config/hypr/bindings.lua.",
+  "settings.notActive": "Enregistré, mais Hyprland ne l’a pas encore chargé. Vérifiez bindings.lua.",
+  "settings.file": "Enregistré dans ~/.config/hypr/bindings.lua",
+  "settings.open": "Réglages"
+}
