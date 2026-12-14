@@ -35,6 +35,8 @@ o.bind("SUPER + E", "Exposé", { panel = "mdespeuilles.expose" })
 ## Installation et mise à jour
 
 ```bash
+git clone https://github.com/mdespeuilles/omarchy-expose.git
+cd omarchy-expose
 ./install.sh                     # copie le plugin et met l'icône dans la barre
 ./install.sh --bind "SUPER + E"  # ajoute aussi le raccourci
 omarchy restart shell            # nécessaire après une mise à jour (plugin keepLoaded)
