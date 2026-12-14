@@ -50,3 +50,7 @@ Le shell ne suit pas les liens symboliques, donc le plugin est copié dans `~/.c
 - `Expose.qml` est l'overlay, `WindowCard.qml` une miniature (Quickshell `ScreencopyView`), `BarWidget.qml` l'icône de la barre et `SettingsDialog.qml` la modale de réglages.
 - `Shortcut.js` convertit une touche Qt en raccourci Hyprland et détecte les conflits ; `shortcut.sh` lit et écrit `bindings.lua`. Tests : `node tests/shortcut.test.js`.
 - Diagnostic : `omarchy-shell shell call mdespeuilles.expose debugWindows ""` (l'overlay doit avoir été ouvert une fois).
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
